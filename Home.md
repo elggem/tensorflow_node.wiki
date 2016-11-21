@@ -1,4 +1,4 @@
-This note gives a sketch of the “DeSTIN with autoencoders” structure. For refrences regarding DeSTIN and it's interface to PLN/OpenCog see [here](references).
+This note (written by Ben Goertzel) gives a sketch of the “DeSTIN with autoencoders” structure. For refrences regarding DeSTIN and it's interface to PLN/OpenCog see [here](references).
 
 The high-level goal (aka hope) of this architecture is to deliver high accuracy along with referential transparency (ability to understand the internal representations of the network, both for humans and for AI’s like OpenCog’s pattern miner).
 
