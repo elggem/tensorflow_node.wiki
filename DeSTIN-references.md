@@ -1,0 +1,1 @@
+> [Deep Spatiotemporal Feature Learning with Application to Image Classification (Karnowski et al. 2010)](http://ieeexplore.ieee.org/document/5708961/)
