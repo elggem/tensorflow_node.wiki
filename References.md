@@ -13,3 +13,10 @@ This is a list of references describing the general architecture of DeSTIN and h
 ## DeSTIN with OpenCog
 
   - [Perception Processing for General Intelligence, Part II: Bridging the Symbolic/Subsymbolic Gap (Goertzel et al. 2012)](http://goertzel.org/DeSTIN_OpenCog_paper.pdf)
+
+## Adversarial Networks
+
+In order to generate disentangled representations on the higher layers, we are going to utilize something like InfoGAN. Reading material for these are:
+
+  - Goodfellow I, Pouget-Abadie J, Mirza M, et al. Generative Adversarial Nets. Adv Neural Inf Process Syst 27. 2014:2672-2680. http://papers.nips.cc/paper/5423-generative-adversarial-nets.pdf.
+  - Chen X, Duan Y, Houthooft R, Schulman J, Sutskever I, Abbeel P. InfoGAN: Interpretable Representation Learning by Information Maximizing Generative Adversarial Nets. arXiv:160603657 [csLG]. 2016:1-14. http://arxiv.org/abs/1606.03657.
